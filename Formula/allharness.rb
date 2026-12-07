@@ -4,7 +4,7 @@ class Allharness < Formula
   desc "Local-first multi-agent coordination protocol, Git worktree isolation, and MCP gateway"
   homepage "https://github.com/arien-max/AllHarness"
   url "https://github.com/arien-max/AllHarness/releases/download/v0.4.0/allharness-0.4.0.tar.gz"
-  sha256 "a54c03495d601aeb9449d30d93ee89d8317f3dbb0f17b2695eb0753f34a0c027"
+  sha256 "b683f1e89190366c0a7541a70b8125d99b75ef84c68a1dc4512e4cf982fc21a2"
   license "MIT"
 
   depends_on "python-setuptools" => :build
